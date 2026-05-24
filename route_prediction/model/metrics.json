@@ -1,0 +1,24 @@
+{
+  "efficiency_mae": 0.0013,
+  "efficiency_r2": 0.9993,
+  "time_mae_min": 1.07,
+  "time_r2": 0.9994,
+  "train_samples": 948,
+  "test_samples": 238,
+  "features_used": [
+    "stop_count",
+    "total_distance_km",
+    "total_visit_duration_min",
+    "start_hour",
+    "day_of_week_num",
+    "is_weekend",
+    "month",
+    "week_of_year",
+    "distance_per_stop",
+    "time_per_stop",
+    "route_density",
+    "avg_driver_speed",
+    "driver_efficiency",
+    "is_peak_hour"
+  ]
+}
